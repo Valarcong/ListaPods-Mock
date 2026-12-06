@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Toyota",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1992_(J)_Toyota_Corolla_Executive.jpg"
+    },
+    {
+        "name": "BMW",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1990_(H)_BMW_318I_Lux.jpg"
+    },
+    {
+        "name": "Audi",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1995_(N)_Audi_A6_2.0_SE.jpg"
+    },
+    {
+        "name": "Mercedes-Benz",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2000_(W)_Mercedes_CLK_Coupe.jpg"
+    },
+    {
+        "name": "Porsche",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1986_(D)_Porsche_924.jpg"
+    }
+]
